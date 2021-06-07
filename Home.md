@@ -84,3 +84,27 @@ The residence variable is usually RESID_XX, but `RESIC_11` appears in DS1 1998-2
 
 ## Birth year and month
 Both birth year and birth month have two variables, `V_BTHYR` (`V_BTHMON`) and `V_BTHYR_14` (`V_BTHMON_14`). I used `V_BTHYR` and `V_BTHMON` as they have far fewer missing values. When `V_BTHYR` (`V_BTHMON`) is missing, I use `V_BTHYR_14` (`V_BTHMON_14`) to fill in. 
+
+## Survival status
+The survey provides the following status variables with the naming convention `DTHxx_yy`, where `xx` and `yy` represent the two consecutive interview waves. 
+
+| Variable |                                  Definition                                  |
+|:--------:|:----------------------------------------------------------------------------:|
+| DTH00_02 | Status of survival, death, or lost to follow-up from 2000 to 2002 waves      |
+| DTH02_05 | Status of survival, death, or lost to follow-up from the 2002 to 2005 waves  |
+| DTH05_08 | Status of survival, death, or lost to follow-up from the 2005 to 2008 waves  |
+| DTH08_11 | Status of survival, death, or lost to follow-up from 2008 to 2011 waves      |
+| DTH11_14 | Status of survival, death, or lost to follow-up from 2011/2012 to 2014 waves |
+| DTH98_00 | Status of survival, death, or lost to follow-up from 1998 to 2000 waves      |
+
+
+Note that the last file `DS7 2014` does not contain any of the survival status variables.
+|               | DTH98_00           | DTH00_02           | DTH02_05           | DTH05_08           | DTH08_11           | DTH11_14           |
+|---------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
+| DS1 1998-2014 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS2 2000-2014 |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS3 2002-2014 |                    |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS4 2005-2014 |                    |                    |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS5 2008-2014 |                    |                    |                    |                    | :heavy_check_mark: | :heavy_check_mark: |
+| DS6 2011-2014 |                    |                    |                    |                    |                    | :heavy_check_mark: |
+| DS7 2014      |                    |                    |                    |                    |                    |                    |
