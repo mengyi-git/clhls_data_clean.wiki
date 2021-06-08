@@ -15,7 +15,7 @@ To create a single data set in the wide format, I created a subset of each of th
 | DS7 2014 Cross-Sectional Data, Version 1     |             7,192  |                                  1,125  |
 | Total                                        |          85,905    |                                44,620   |
 
-Before concatenating the selected data sets, some of the variable need to be renamed to avoid confusion in the final data set. The details can be found in the renaming code. Below is an overview of the naming convention.
+Before concatenating the selected data sets, some of the variables need to be renamed to avoid confusion in the final data set. The details can be found in the renaming code. Below is an overview of the naming convention.
 
 # Variable names
 I only looked at variables that were relevant to my research projects. Having said that, the naming conventions of other variables might be similar.
@@ -31,12 +31,21 @@ The overall naming convention in the raw data is a name followed by an underscor
 | 2011-12          | _11    |
 | 2014             | _14    |
 
-If there is no year digit suffix, the variable corresponds to the earliest interview wave in that particular data set. For example, `E1` in DS2 2000-2014 Longitudinal Data was recorded in 2000, whereas `E1` in DS3 2002-2014 Longitudinal Data was recorded in 2002. 
+If there is no year digit suffix, the variable corresponds to the earliest interview wave in that particular data set. For example, `E1` (whether one needed assistance in bathing) in DS2 2000-2014 Longitudinal Data was recorded in 2000, whereas `E1` in DS3 2002-2014 Longitudinal Data was recorded in 2002. 
+|               |         E1         |        E1_0        |        E1_2        |        E1_5        |        E1_8        |        E1_11       |        E1_14       |
+|---------------|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
+| DS1 1998-2014 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS2 2000-2014 | :heavy_check_mark: |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS3 2002-2014 | :heavy_check_mark: |                    |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS4 2005-2014 | :heavy_check_mark: |                    |                    |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| DS5 2008-2014 | :heavy_check_mark: |                    |                    |                    |                    | :heavy_check_mark: | :heavy_check_mark: |
+| DS6 2011-2014 | :heavy_check_mark: |                    |                    |                    |                    |                    | :heavy_check_mark: |
+| DS7 2014      | :heavy_check_mark: |                    |                    |                    |                    |                    |                    |
 
 There are some exceptions to the general rule. Below is an incomplete list. 
 
 ## Interview day, month, year
-If the interview occurred in 2000, 2002, 2005 or 2008, there is no variable that records the interview year. Additional variables need to be created if the interview year information is relevant to you. If the interview occurred in 1998-99, there is no underscore in the variable name. 
+If the interview occurred in 2000, 2002, 2005, or 2008, there is no variable that records the interview year. Additional variables need to be created if the interview year information is relevant to you. If the interview occurred in 1998-99, there is no underscore in the variable name. 
 
 The list of variables in each data set can be found below.
 
