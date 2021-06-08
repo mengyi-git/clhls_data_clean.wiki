@@ -97,12 +97,12 @@ Both birth year and birth month have two variables, `V_BTHYR` (`V_BTHMON`) and `
 ## Survival status
 The survey provides the following status variables with the naming convention `DTHxx_yy`, where `xx` and `yy` represent the two consecutive interview waves. 
 
-| Variable |                                  Definition                                  |
-|:--------:|:----------------------------------------------------------------------------:|
-| DTH00_02 | Status of survival, death, or lost to follow-up from 2000 to 2002 waves      |
-| DTH02_05 | Status of survival, death, or lost to follow-up from the 2002 to 2005 waves  |
-| DTH05_08 | Status of survival, death, or lost to follow-up from the 2005 to 2008 waves  |
-| DTH08_11 | Status of survival, death, or lost to follow-up from 2008 to 2011 waves      |
+| Variable |                                  Definition                              |
+|:--------:|--------------------------------------------------------------------------|
+| DTH00_02 | Status of survival, death, or lost to follow-up from 2000 to 2002 waves  |
+| DTH02_05 | Status of survival, death, or lost to follow-up from 2002 to 2005 waves  |
+| DTH05_08 | Status of survival, death, or lost to follow-up from 2005 to 2008 waves  |
+| DTH08_11 | Status of survival, death, or lost to follow-up from 2008 to 2011 waves  |
 | DTH11_14 | Status of survival, death, or lost to follow-up from 2011/2012 to 2014 waves |
 | DTH98_00 | Status of survival, death, or lost to follow-up from 1998 to 2000 waves      |
 
