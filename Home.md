@@ -80,7 +80,7 @@ The list of variables in each data set can be found below.
 | DS7 2014      |                    |                    | :heavy_check_mark: |                    |                    |
 
 ## Residence
-The residence variable is usually RESID_XX, but `RESIC_11` appears in DS1 1998-2014 Longitudinal Data to DS4 2005-2014 Longitudinal Data.
+The residence variable is usually `RESID_xx`, but `RESIC_11` appears in DS1 1998-2014 Longitudinal Data to DS4 2005-2014 Longitudinal Data.
 |               | RESIC_11           | RESID_0            | RESID_11           | RESID_2            | RESID_5            | RESID_8            | RESIDENC           | RESIDENC_14        |
 |---------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
 | DS1 1998-2014 | :heavy_check_mark: | :heavy_check_mark: |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
