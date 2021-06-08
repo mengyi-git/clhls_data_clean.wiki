@@ -42,7 +42,7 @@ If there is no year digit suffix, the variable corresponds to the earliest inter
 | DS6 2011-2014 | :heavy_check_mark: |                    |                    |                    |                    |                    | :heavy_check_mark: |
 | DS7 2014      | :heavy_check_mark: |                    |                    |                    |                    |                    |                    |
 
-There are some exceptions to the general rule. Below is an incomplete list. 
+There are some **exceptions** to the general rule. Below is an incomplete list. 
 
 ## Interview day, month, year
 If the interview occurred in 2000, 2002, 2005, or 2008, there is no variable that records the interview year. Additional variables need to be created if the interview year information is relevant to you. If the interview occurred in 1998-99, there is no underscore in the variable name. 
