@@ -4,7 +4,7 @@ This page is to document the data cleaning procedure.
 # Method
 To create a single dataset in the wide format, I created a subset of each of the raw data. The subset criterion is that the earliest year of records in the data corresponds to the year when the selected individuals joined the survey. For instance, the records of those who joined the survey in 1998 are selected from DS1 1998-2014 Longitudinal Data. The records of those who joined the survey in 2002 are selected from DS1 2002-2014 Longitudinal Data. This can be achieved by the `merge` statement in SAS. The number of observations in the raw and the new datasets is shown below.
 
-| Data Name                                    | No. of Obs.        | No. of New Subjects                     |
+| Dataset Name                                 | No. of observations        | No. of new subjects             |
 |----------------------------------------------|-------------------:|----------------------------------------:|
 | DS1 1998-2014 Longitudinal Data, Version   1 |             9,093  |                                  9,093  |
 | DS2 2000-2014 Longitudinal Data, Version   1 |          11,199    |                                  6,368  |
